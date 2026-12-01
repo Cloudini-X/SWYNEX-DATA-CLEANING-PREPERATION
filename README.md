@@ -27,3 +27,12 @@ The cleaned agriculture dataset is provided in the repository as a ZIP file.
 
 ### Outcome
 Successfully completed the data cleaning and preparation process, making the dataset more consistent and suitable for further analysis.
+
+## Dataset Files
+
+The raw and cleaned datasets for this project are available below:
+
+-  Cleaned Agriculture Dataset(https://drive.google.com/file/d/1NhwGj1CXyfam9kYN9j9DEahzg1XiiNNW/view?usp=sharing)
+-  Raw Agriculture Dataset(https://drive.google.com/file/d/1gkdUr4E9pNqCQya09wVszSPQIeETm8OK/view?usp=sharing)
+
+Both datasets are hosted on Google Drive due to their large file sizes.
